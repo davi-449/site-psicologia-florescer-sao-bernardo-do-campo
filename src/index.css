@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #43867d;
+  --secondary: #2D5A27;
+  --accent: #F5F5DC;
+}
+
+body {
+  @apply font-sans text-secondary-900 bg-secondary-50;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.btn-primary {
+  @apply bg-primary-500 hover:bg-primary-600 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 inline-block text-center;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
